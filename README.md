@@ -9,7 +9,7 @@ Master index for all active work, ongoing responsibilities, reference material, 
 
 | Repo | Description | Status |
 |------|-------------|--------|
-| *(none yet)* | | |
+| [p-blendbot](https://github.com/hongsunpyo-spec/p-blendbot) | Touch-first iPad blending game for pre-K reading | Active |
 
 ---
 
